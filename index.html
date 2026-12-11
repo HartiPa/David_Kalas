@@ -42,7 +42,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
     rel="stylesheet" />
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="https://unpkg.com/lucide@1.90.0/dist/umd/lucide.min.js"></script>
   <style>
     /* Nez se JS dostane ke slovu, ukaz jen prvnich 9 */
     .portfolio-grid.strankovane .portfolio-item:nth-child(n+10) {
@@ -1215,6 +1215,18 @@
       color: rgba(255, 255, 255, 0.6);
     }
 
+    .contact-odkaz:link,
+    .contact-odkaz:visited {
+      color: rgba(255, 255, 255, 0.6);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .contact-odkaz:hover,
+    .contact-odkaz:focus {
+      color: var(--gold);
+    }
+
     .contact-detail-text strong {
       display: block;
       color: rgba(255, 255, 255, 0.9);
@@ -1326,11 +1338,6 @@
         opacity: 1;
         transform: translateY(0);
       }
-    }
-
-    50% {
-      opacity: 1;
-    }
     }
 
     .reveal {
@@ -1690,8 +1697,6 @@
         <a href="#portfolio" class="btn-primary">Prohlédnout portfolio</a>
         <a href="#cenik" class="btn-outline">Ceník</a>
       </div>
-    </div>
-    <span>Scroll</span>
     </div>
   </section>
 
@@ -2346,11 +2351,10 @@
             <div class="contact-detail-icon"><i data-lucide="at-sign" style="width:18px;height:18px;stroke-width:1.3"></i></div>
             <div class="contact-detail-text">
               <strong>Instagram</strong>
-            <a class="contact-odkaz" href="https://www.instagram.com/david.kalas" target="_blank" rel="noopener">@david.kalas</a>
+              <a class="contact-odkaz" href="https://www.instagram.com/david.kalas" target="_blank"
+                rel="noopener">@david.kalas</a>
+            </div>
           </div>
-        </div>
-      </div>
-    </div>
         </div>
       </div>
       <div class="reveal" style="transition-delay:0.15s">
